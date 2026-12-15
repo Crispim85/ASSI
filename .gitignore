@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+*.parquet
+*.jsonl.gz
+.DS_Store
